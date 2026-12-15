@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Machine Studio",
+  "description": "Estudio determinista de animación 3D pixelada en 9:16 (1080×1920 a 60 FPS) para explicar máquinas extremas por dentro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
